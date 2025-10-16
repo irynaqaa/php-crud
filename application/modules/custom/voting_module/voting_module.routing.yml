@@ -1,0 +1,7 @@
+voting_module.results:
+  path: '/admin/voting-results'
+  defaults:
+    _controller: '\Drupal\voting_module\Controller\VotingResultsController::results'
+    _title: 'Voting Results'
+  requirements:
+    _permission: 'administer site configuration'

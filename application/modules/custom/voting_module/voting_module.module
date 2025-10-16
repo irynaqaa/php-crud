@@ -1,0 +1,12 @@
+<?php
+
+/**
+ * Implements hook_help().
+ */
+function voting_module_help($route_name, $route_match) {
+  switch ($route_name) {
+    case 'help.page.voting_module':
+      drupal_set_message(t('Help content for Voting Module.'));
+      break;
+  }
+}
